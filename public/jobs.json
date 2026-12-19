@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:05:42.925Z",
+  "generatedAt": "2026-12-19T00:01:47.433Z",
   "sourceHealth": [
     {
       "name": "잡코리아",
@@ -18,7 +18,7 @@
     {
       "name": "Moloco Careers",
       "ok": true,
-      "count": 11,
+      "count": 9,
       "message": "회사 공식 채용 API 수집 완료",
       "url": "https://www.moloco.com/careers"
     },
@@ -211,7 +211,7 @@
         "Manufacturing AI",
         "Robotics"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z"
+      "collectedAt": "2026-12-19T00:01:47.433Z"
     },
     {
       "id": "curated-hdhyundai-2026-07-research-hhi",
@@ -243,14 +243,14 @@
         "Robotics",
         "Data Engineering"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z"
+      "collectedAt": "2026-12-19T00:01:47.433Z"
     },
     {
       "id": "사람인-w0cslx",
       "source": "사람인",
       "company": "한솔PNS(주) 아이티서비스부문",
       "title": "AI 머신러닝 엔지니어 경력 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55687903&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55687903&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -261,7 +261,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -272,7 +272,7 @@
       "source": "사람인",
       "company": "유어피플",
       "title": "AI 머신러닝 모델 개발 (바이오)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55770214&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55770214&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -283,7 +283,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "분류 필요",
       "focusKeywords": [
         "AI"
@@ -294,7 +294,7 @@
       "source": "사람인",
       "company": "글로빛(주)",
       "title": "[글로빛논문컨설팅] 빅데이터 분석,AI(머신러닝,딥러닝)박사",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769101&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769101&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "확인 필요",
@@ -306,7 +306,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Science"
@@ -317,7 +317,7 @@
       "source": "사람인",
       "company": "한화시스템(주)",
       "title": "[한화시스템/ICT] AI 인재Pool 등록(머신러닝 엔지니어)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804810&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804810&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -329,7 +329,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Engineering"
@@ -340,7 +340,7 @@
       "source": "사람인",
       "company": "클레로보틱스(주)",
       "title": "로봇 머신러닝 엔지니어 (Physical AI)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55665971&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55665971&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -352,7 +352,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -364,7 +364,7 @@
       "source": "사람인",
       "company": "이에이치알앤씨(주)",
       "title": "[환경] 머신러닝, AI 연구 석사 전문연구요원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583665&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583665&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "신입",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -377,7 +377,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Science"
@@ -388,7 +388,7 @@
       "source": "사람인",
       "company": "이에이치알앤씨(주)",
       "title": "[환경] 머신러닝, AI 서버 시스템 관리 석사 전문연구요원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583892&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55583892&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "신입",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -401,7 +401,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Science"
@@ -412,7 +412,7 @@
       "source": "사람인",
       "company": "에스케이온(주)",
       "title": "SK온 제조 AI / ML Ops Engineer 채용 (MLOps / DevOps)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728828&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728828&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -425,7 +425,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Manufacturing AI",
@@ -437,7 +437,7 @@
       "source": "사람인",
       "company": "(주)펀진",
       "title": "DL/ML AI엔지니어 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55842068&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55842068&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -451,7 +451,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -462,7 +462,7 @@
       "source": "사람인",
       "company": "(주)디케이테크인",
       "title": "[카카오자회사] Machine Learning 엔지니어 채용 (대화형 AI)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55859903&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55859903&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -475,7 +475,7 @@
       "skills": [
         "PyTorch"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -486,7 +486,7 @@
       "source": "사람인",
       "company": "㈜아이엔소프트",
       "title": "Python 기반 ML 파이프라인 및 AI Agent 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55795777&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55795777&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -499,7 +499,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -510,7 +510,7 @@
       "source": "사람인",
       "company": "(주)비상교육",
       "title": "AI/ML 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55404063&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55404063&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -525,7 +525,7 @@
         "Python",
         "SQL"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Engineering"
@@ -536,7 +536,7 @@
       "source": "사람인",
       "company": "라온피플(주)",
       "title": "[라온피플] AI 플랫폼 개발자(ML 도메인) 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759727&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55759727&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -549,7 +549,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -561,7 +561,7 @@
       "source": "사람인",
       "company": "(주)럭스로보",
       "title": "ML/AI 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705227&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705227&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -572,7 +572,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -583,7 +583,7 @@
       "source": "사람인",
       "company": "팜커넥트(주)",
       "title": "[팜커넥트] 스마트 농업 플랫폼 개발자 (AI/ML) 경력직 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55544556&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55544556&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -597,7 +597,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "MLOps",
@@ -610,7 +610,7 @@
       "source": "사람인",
       "company": "엔터웨이파트너스",
       "title": "라이징 스타트업 물류시장을 혁신할 AI/ML 개발자",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55796505&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55796505&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -624,7 +624,7 @@
         "PyTorch",
         "TensorFlow"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "분류 필요",
       "focusKeywords": [
         "AI"
@@ -635,7 +635,7 @@
       "source": "사람인",
       "company": "(주)위트글로벌",
       "title": "AI 추천 시스템 시니어 ML 엔지니어 (경력 5년 이상)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55774377&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55774377&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "경력 5년 이상",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -650,10 +650,32 @@
         "PyTorch",
         "TensorFlow"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Recommendation"
+      ]
+    },
+    {
+      "id": "사람인-1d6uf9s",
+      "source": "사람인",
+      "company": "(주)이노메트리",
+      "title": "[X-ray 및 CT 검사장비 AI 솔루션] 각 부문 신입 및 경력 모집",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868788&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
+      "career": "신입",
+      "careerGroup": "junior",
+      "education": "고졸↑",
+      "location": "경기",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "머신러닝"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "AI"
       ]
     },
     {
@@ -661,7 +683,7 @@
       "source": "사람인",
       "company": "(주)네패스",
       "title": "(주)네패스 AI정보화파트 신입 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55852870&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55852870&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "신입",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -675,7 +697,7 @@
         "Python",
         "AWS"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -686,7 +708,7 @@
       "source": "사람인",
       "company": "한미반도체㈜",
       "title": "[한미반도체] AI연구본부(신입/경력) 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55399769&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55399769&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "신입",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -698,7 +720,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -709,7 +731,7 @@
       "source": "사람인",
       "company": "토스뱅크(주)",
       "title": "AI Manager",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55815474&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55815474&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=912890c5-a939-4e74-b8c9-ed97372c8812",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -720,58 +742,10 @@
         "AI·데이터"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "사람인-1hoekxt",
-      "source": "사람인",
-      "company": "(주)미디어윌네트웍스",
-      "title": "[알바천국본사] AI 개발자 정규직 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55616717&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "대졸↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "머신러닝",
-        "AI Research"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "AI"
-      ]
-    },
-    {
-      "id": "사람인-1rhpn6r",
-      "source": "사람인",
-      "company": "(주)비트컴퓨터",
-      "title": "AI 개발자 모집 (헬스케어 / 의료 음성인식·LLM)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55458034&location=ts&searchword=AI+%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=e406e83b-066b-4289-80f2-b51d67e2aa23",
-      "career": "경력무관",
-      "careerGroup": "junior",
-      "education": "학력무관",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "LLM/NLP",
-        "Data Science",
-        "머신러닝"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "LLM",
-        "Data Science"
       ]
     },
     {
@@ -779,7 +753,7 @@
       "source": "사람인",
       "company": "(주)엔젤로보틱스",
       "title": "2026 엔젤로보틱스 Physical AI 사업부문(대전) 각 분야 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775145&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55775145&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -790,7 +764,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -801,7 +775,7 @@
       "source": "사람인",
       "company": "(주)이노시뮬레이션",
       "title": "Physical AI 시뮬레이션 플랫폼 SW개발 엔지니어 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55857524&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55857524&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -815,7 +789,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -827,7 +801,7 @@
       "source": "사람인",
       "company": "알에스오토메이션(주)",
       "title": "[연구소] Physical AI 구동제어 AI·SW 개발자 모집 (신입/경력)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55845795&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55845795&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -839,7 +813,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -850,7 +824,7 @@
       "source": "사람인",
       "company": "주식회사크로노부스트",
       "title": "크로노부스트 Physical AI 엔지니어 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868591&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55868591&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -863,7 +837,7 @@
         "Data Engineering"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -872,11 +846,55 @@
       ]
     },
     {
+      "id": "사람인-ar3dpk",
+      "source": "사람인",
+      "company": "메가존(주)",
+      "title": "[메가존] 경남 Physical AI 과제 투입 정부 R&D 사업관리 청년",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55876022&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
+      "career": "신입",
+      "careerGroup": "junior",
+      "education": "학력무관",
+      "location": "경남",
+      "employmentType": "정규직",
+      "deadline": "상시채용",
+      "fields": [
+        "Physical AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Physical AI"
+      ]
+    },
+    {
+      "id": "사람인-lbmkps",
+      "source": "사람인",
+      "company": "(주)엘지에너지솔루션",
+      "title": "[CDO] AI/빅데이터 분야 상시 모집( Physical AI )",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55480480&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
+      "career": "신입·경력",
+      "careerGroup": "junior",
+      "education": "석사↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Physical AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Physical AI"
+      ]
+    },
+    {
       "id": "사람인-1cn37zx",
       "source": "사람인",
       "company": "(주)로보티즈",
       "title": "[로보티즈AI] 제조현장 Physical AI 매니퓰레이션 엔지니어 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55353552&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55353552&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -889,7 +907,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -897,33 +915,11 @@
       ]
     },
     {
-      "id": "사람인-lbmkps",
-      "source": "사람인",
-      "company": "(주)엘지에너지솔루션",
-      "title": "[CDO] AI/빅데이터 분야 상시 모집( Physical AI )",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55480480&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
-      "career": "신입·경력",
-      "careerGroup": "junior",
-      "education": "석사↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Physical AI"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "Physical AI"
-      ]
-    },
-    {
       "id": "사람인-2f1jgi",
       "source": "사람인",
       "company": "(주)로보티즈",
       "title": "[로보티즈AI] physical AI 학습 파이프라인 엔지니어 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55609731&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55609731&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -935,7 +931,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -946,7 +942,7 @@
       "source": "사람인",
       "company": "(주)티로보틱스",
       "title": "[티로보틱스] 로봇 SW·로봇 기구 설계· Physical AI 경력 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705913&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55705913&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -957,7 +953,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -969,7 +965,7 @@
       "source": "사람인",
       "company": "클레로보틱스(주)",
       "title": "로봇 머신러닝 엔지니어 ( Physical AI )",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55665971&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55665971&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -981,7 +977,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -993,7 +989,7 @@
       "source": "사람인",
       "company": "(주)두핸즈",
       "title": "Physical AI Researcher",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832403&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832403&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "고졸↑",
@@ -1008,7 +1004,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1019,7 +1015,7 @@
       "source": "사람인",
       "company": "SK(주) AX",
       "title": "Digital Twin Physical AI 개발 전문가 영입",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832725&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832725&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1034,7 +1030,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Physical AI",
@@ -1046,7 +1042,7 @@
       "source": "사람인",
       "company": "(주)모라이",
       "title": "Physical AI 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786625&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786625&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -1059,7 +1055,30 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Physical AI"
+      ]
+    },
+    {
+      "id": "사람인-tl1vfx",
+      "source": "사람인",
+      "company": "(주)엔닷라이트",
+      "title": "[인턴] AI Researcher ( Physical AI )",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55807127&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
+      "career": "인턴",
+      "careerGroup": "intern",
+      "education": "석사↑",
+      "location": "경기",
+      "employmentType": "인턴직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Physical AI",
+        "AI Research"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1070,7 +1089,7 @@
       "source": "사람인",
       "company": "(주)슬릭스",
       "title": "Physical AI 및 센싱 회로설계 엔지니어 (판교스타트업)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55779942&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55779942&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -1078,38 +1097,14 @@
       "employmentType": "정규직",
       "deadline": "마감 확인",
       "fields": [
-        "Physical AI"
+        "Physical AI",
+        "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
-      ]
-    },
-    {
-      "id": "사람인-1tjfgi7",
-      "source": "사람인",
-      "company": "(주)로자이크",
-      "title": "[ROSAIC] Physical AI ·로봇제어 엔지니어 경력채용(추가 채용)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55607890&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
-      "career": "경력무관",
-      "careerGroup": "junior",
-      "education": "학력무관",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Physical AI",
-        "Data Engineering"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "Physical AI",
-        "Robotics",
-        "Data Engineering"
       ]
     },
     {
@@ -1117,7 +1112,7 @@
       "source": "사람인",
       "company": "(주)유엔디로보틱스",
       "title": "로봇 AI, 3D VLA, Physical AI 소프트웨어 엔지니어 모집(구미)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55672482&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55672482&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "초대졸↑",
@@ -1130,7 +1125,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1143,7 +1138,7 @@
       "source": "사람인",
       "company": "텔레픽스(주)",
       "title": "2027 동계 펠로십 : Physical AI 트랙",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55823811&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55823811&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "고졸↑",
@@ -1154,7 +1149,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1165,7 +1160,7 @@
       "source": "사람인",
       "company": "(주)로보아이",
       "title": "[다목적 모바일 양팔로봇 ] Physical AI 엔지니어 경력직 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55731761&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55731761&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1178,7 +1173,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1190,7 +1185,7 @@
       "source": "사람인",
       "company": "(주)도구로보틱스",
       "title": "[도구로보틱스] Physical AI / Robot Learning Engineer",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55780652&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55780652&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -1198,10 +1193,11 @@
       "employmentType": "정규직",
       "deadline": "마감 확인",
       "fields": [
-        "Physical AI"
+        "Physical AI",
+        "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1213,7 +1209,7 @@
       "source": "사람인",
       "company": "현대오토에버(주)",
       "title": "[Tech] AI Engineer - Physical AI Engineer",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=54711994&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=54711994&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -1228,7 +1224,7 @@
         "Python",
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Physical AI",
@@ -1236,37 +1232,11 @@
       ]
     },
     {
-      "id": "사람인-17tx581",
-      "source": "사람인",
-      "company": "NC",
-      "title": "[계약직] Physical AI 로봇 시스템 연구원 모집 (채용시 마감)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55434645&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "석사↑",
-      "location": "경기",
-      "employmentType": "계약직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Physical AI",
-        "AI Research"
-      ],
-      "skills": [
-        "Python"
-      ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "분류 필요",
-      "focusKeywords": [
-        "Physical AI",
-        "Robotics"
-      ]
-    },
-    {
       "id": "사람인-odkmrw",
       "source": "사람인",
       "company": "(주)티로보틱스",
       "title": "[티로보틱스] Physical AI 연구원 (석사 이상, RL·VLA)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55706462&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55706462&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -1278,7 +1248,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1289,7 +1259,7 @@
       "source": "사람인",
       "company": "팀스파르타(주)",
       "title": "[KANT] 오프라인 AI 튜터 모집 (AX / LLM / Physical AI )",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798056&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798056&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -1304,7 +1274,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1317,7 +1287,7 @@
       "source": "사람인",
       "company": "(주)에스오에스랩",
       "title": "[코스닥 상장사] 공간지능 플랫폼기반 Physical AI 개발",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55518821&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55518821&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -1330,7 +1300,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1342,7 +1312,7 @@
       "source": "사람인",
       "company": "(주)플라잎",
       "title": "Physical AI Group Lead",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754913&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754913&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1357,7 +1327,7 @@
         "Python",
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1368,7 +1338,7 @@
       "source": "사람인",
       "company": "피플뱅크코리아(주)",
       "title": "[서초] AI 인프라·GPU 플랫폼 기업 Physical AI Engineer (UAV)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757201&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55757201&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -1380,7 +1350,7 @@
         "MLOps"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1388,35 +1358,11 @@
       ]
     },
     {
-      "id": "사람인-74wy9p",
-      "source": "사람인",
-      "company": "굿커리어",
-      "title": "중견기업 Physical AI 로봇제어 SW개발 대리,과장급 구함(굿커리",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55742440&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
-      "career": "신입·경력",
-      "careerGroup": "junior",
-      "education": "대졸↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Physical AI",
-        "머신러닝"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "분류 필요",
-      "focusKeywords": [
-        "Physical AI",
-        "Robotics"
-      ]
-    },
-    {
       "id": "사람인-334sf6",
       "source": "사람인",
       "company": "주식회사 지유에어테크",
       "title": "글로벌 HVAC Physical AI 연구개발 리더 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783456&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55783456&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1429,10 +1375,36 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
+      ]
+    },
+    {
+      "id": "사람인-10d7mnk",
+      "source": "사람인",
+      "company": "내비간티스코리아(유)",
+      "title": "[SW] AI 엔지니어 (로봇· Physical AI )",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55876301&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "석사↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Physical AI",
+        "머신러닝"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "분류 필요",
+      "focusKeywords": [
+        "Physical AI",
+        "Robotics"
       ]
     },
     {
@@ -1440,7 +1412,7 @@
       "source": "사람인",
       "company": "씨제이대한통운(주)",
       "title": "로봇 S/W Engineer ( Physical AI 개발) 경력사원 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=54100902&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=54100902&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -1452,7 +1424,7 @@
         "Data Engineering"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1461,35 +1433,11 @@
       ]
     },
     {
-      "id": "사람인-otyjcd",
-      "source": "사람인",
-      "company": "씨메스로보틱스(주)",
-      "title": "Physical AI 플랫폼 개발",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55729117&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "석사↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Physical AI",
-        "MLOps"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "Physical AI",
-        "MLOps"
-      ]
-    },
-    {
       "id": "사람인-1enktqa",
       "source": "사람인",
       "company": "씨메스로보틱스(주)",
       "title": "Physical AI 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728579&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728579&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -1500,10 +1448,34 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
+      ]
+    },
+    {
+      "id": "사람인-otyjcd",
+      "source": "사람인",
+      "company": "씨메스로보틱스(주)",
+      "title": "Physical AI 플랫폼 개발",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55729117&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "석사↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Physical AI",
+        "MLOps"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Physical AI",
+        "MLOps"
       ]
     },
     {
@@ -1511,7 +1483,7 @@
       "source": "사람인",
       "company": "씨메스로보틱스(주)",
       "title": "Physical AI SW Field Engineer(계약직)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728601&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728601&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1522,7 +1494,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1533,7 +1505,7 @@
       "source": "사람인",
       "company": "(주)HR컨설팅그룹",
       "title": "(코스닥) Physical AI 학습 파이프라인 엔지니어모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55833778&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55833778&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1544,7 +1516,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1555,7 +1527,7 @@
       "source": "사람인",
       "company": "(주)HR컨설팅그룹",
       "title": "(코스닥) 제조현장 Physical AI 매니퓰레이션 엔지니어 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55833940&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55833940&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1567,7 +1539,7 @@
         "Industrial AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1579,7 +1551,7 @@
       "source": "사람인",
       "company": "(주)링크앤스카우트",
       "title": "[코스닥 로봇 상장사] Physical AI 매니퓰레이션 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55763474&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55763474&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1590,7 +1562,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1602,7 +1574,7 @@
       "source": "사람인",
       "company": "(주)링크앤스카우트",
       "title": "[코스닥 로봇 상장사] Physical AI 로봇시스템·현장통합",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55763479&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55763479&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1613,7 +1585,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1625,7 +1597,7 @@
       "source": "사람인",
       "company": "(주)현전사",
       "title": "(주)현전사 Physical AI (로봇/비전/시스템) 경력 필드 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55785599&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55785599&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "고졸↑",
@@ -1636,7 +1608,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -1648,7 +1620,7 @@
       "source": "사람인",
       "company": "메가존(주)",
       "title": "[메가존] 총무 경남 Physical AI 과제 투입 청년 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55732378&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55732378&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -1659,7 +1631,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1670,7 +1642,7 @@
       "source": "사람인",
       "company": "메가존(주)",
       "title": "[메가존] 경남 Physical AI 과제 투입 B2B 마케팅 청년 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870344&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870344&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -1681,7 +1653,7 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
@@ -1692,7 +1664,7 @@
       "source": "사람인",
       "company": "(주)투모로 로보틱스",
       "title": "[투모로 로보틱스] Physical AI 사업개발 실무 담당 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55582911&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55582911&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1703,18 +1675,18 @@
         "Physical AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI"
       ]
     },
     {
-      "id": "사람인-9jefau",
+      "id": "사람인-tehcoa",
       "source": "사람인",
       "company": "리쿠르트퍼스트코리아(주)",
-      "title": "[AI 반도체] Physical Implementation Engineer",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55856495&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=1dcc37b9-b319-408f-9d28-bdadcedecde6",
+      "title": "[AI 반도체] Physical Design Engineer",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55856476&location=ts&searchword=Physical+AI&searchType=search&paid_fl=n&search_uuid=2d44af56-8649-4cfb-9b66-0a6fcd54512d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1726,7 +1698,7 @@
         "AI/AX"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "MLOps",
@@ -1738,7 +1710,7 @@
       "source": "사람인",
       "company": "삼성메디슨(주)",
       "title": "[로봇제어/비전] ' Vision AI 개발' 경력사원 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55827327&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55827327&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -1751,7 +1723,7 @@
         "Industrial AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Physical AI",
@@ -1761,11 +1733,33 @@
       ]
     },
     {
+      "id": "사람인-24v67i",
+      "source": "사람인",
+      "company": "(주)스펙트라브레인",
+      "title": "Vision AI Engineer",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55815888&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "대졸↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Vision AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Vision AI"
+      ]
+    },
+    {
       "id": "사람인-vlpntg",
       "source": "사람인",
       "company": "피스업(주)",
       "title": "[Only Korean] [정부 R&D 과제] Vision AI 개발 연구원 (청년)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55765931&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55765931&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "고졸↑",
@@ -1778,7 +1772,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -1789,7 +1783,7 @@
       "source": "사람인",
       "company": "(주)토페스",
       "title": "[별내 기술연구소] Vision AI 개발 리더/신입 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648195&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648195&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -1801,29 +1795,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "Vision AI"
-      ]
-    },
-    {
-      "id": "사람인-vx14ji",
-      "source": "사람인",
-      "company": "(주)바이트사이즈",
-      "title": "Vision AI 개발자채용(경력)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769815&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "대졸↑",
-      "location": "부산",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Vision AI"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -1834,7 +1806,7 @@
       "source": "사람인",
       "company": "(주)케이텍",
       "title": "프로그램 개발자 모집(Machine Vision, AI(Python), C, C#, C++)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55827461&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55827461&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "초대졸↑",
@@ -1848,29 +1820,7 @@
         "Python",
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "Vision AI"
-      ]
-    },
-    {
-      "id": "사람인-24v67i",
-      "source": "사람인",
-      "company": "(주)스펙트라브레인",
-      "title": "Vision AI Engineer",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55815888&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "대졸↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Vision AI"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -1881,7 +1831,7 @@
       "source": "사람인",
       "company": "주식회사 슈어포인트",
       "title": "[슈어포인트] Vision AI 분석 시스템 개발자 모집(신입/경력)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55389771&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55389771&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -1894,7 +1844,7 @@
         "Industrial AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -1907,7 +1857,7 @@
       "source": "사람인",
       "company": "(주)케이에이치정보교육원",
       "title": "[KDT AI Campus] Vision AI ·딥러닝 실무 강사 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782598&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782598&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -1920,7 +1870,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -1928,11 +1878,33 @@
       ]
     },
     {
+      "id": "사람인-vx14ji",
+      "source": "사람인",
+      "company": "(주)바이트사이즈",
+      "title": "Vision AI 개발자채용(경력)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769815&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "대졸↑",
+      "location": "부산",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Vision AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Vision AI"
+      ]
+    },
+    {
       "id": "사람인-vygcxw",
       "source": "사람인",
       "company": "(주)제트",
       "title": "[AI Agent 스타트업 ZET] Vision AI Engineer를 채용합니다",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55427466&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55427466&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -1943,7 +1915,7 @@
         "Vision AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -1954,7 +1926,7 @@
       "source": "사람인",
       "company": "(주)마크애니",
       "title": "[경력] Vision AI 개발 리드 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808070&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808070&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -1966,7 +1938,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -1977,7 +1949,7 @@
       "source": "사람인",
       "company": "(주)에이투마인드",
       "title": "Vision AI 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55418133&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55418133&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -1988,7 +1960,7 @@
         "Vision AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -1999,7 +1971,7 @@
       "source": "사람인",
       "company": "(주)씨이랩",
       "title": "[경력] IT 솔루션 영업( Vision AI )",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832698&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55832698&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -2010,7 +1982,7 @@
         "Vision AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2021,7 +1993,7 @@
       "source": "사람인",
       "company": "(주)정원에스에프에이",
       "title": "자율주행 로봇 / 협동 로봇 / ROS / Vision / AI 개발 직무",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55860333&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55860333&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -2033,7 +2005,7 @@
         "Vision AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -2046,7 +2018,7 @@
       "source": "사람인",
       "company": "(주)코매퍼",
       "title": "Computer Vision (AI 연구R&D) 엔지니어 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867073&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55867073&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2058,7 +2030,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2069,7 +2041,7 @@
       "source": "사람인",
       "company": "(주)모빌리티랩",
       "title": "Vision Sensing & AI Algorithm Engineer (드론/자율비행)개발자",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55401416&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55401416&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2083,35 +2055,10 @@
       "skills": [
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
-        "Vision AI"
-      ]
-    },
-    {
-      "id": "사람인-e7ofdb",
-      "source": "사람인",
-      "company": "주식회사 브이원텍",
-      "title": "Machine Vision Application & AI Agent Platform 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55459068&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
-      "career": "신입·경력",
-      "careerGroup": "junior",
-      "education": "초대졸↑",
-      "location": "경기",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Vision AI",
-        "머신러닝"
-      ],
-      "skills": [
-        "C++"
-      ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
         "Vision AI"
       ]
     },
@@ -2120,7 +2067,7 @@
       "source": "사람인",
       "company": "주식회사에스엠티에이아이",
       "title": "[ Vision·VLM 영상 분석 서비스] Technical Product Owner(AI)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808917&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808917&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2133,7 +2080,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -2145,7 +2092,7 @@
       "source": "사람인",
       "company": "주식회사에스엠티에이아이",
       "title": "[ Vision·VLM 영상 분석 서비스] Business Product Owner(AI)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55809629&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55809629&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2157,7 +2104,7 @@
         "Data Science"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -2169,7 +2116,7 @@
       "source": "사람인",
       "company": "코닝나노프로텍(주)",
       "title": "코닝나노프로텍: AI/Machine Vision S/W Engineer",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55714039&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55714039&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2180,7 +2127,7 @@
         "Vision AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2191,7 +2138,7 @@
       "source": "사람인",
       "company": "(주)센텍",
       "title": "AI/Computer Vision 연구개발자(서울-구로)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657805&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657805&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -2203,7 +2150,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2214,7 +2161,7 @@
       "source": "사람인",
       "company": "(주)센텍",
       "title": "AI/Computer Vision 연구개발자(대전)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657779&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657779&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -2226,7 +2173,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2237,7 +2184,7 @@
       "source": "사람인",
       "company": "주식회사 써니웨이브텍(Sunny Wave Tech)",
       "title": "AI/VLM(Vision Language Model) 소프트웨어 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55680941&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55680941&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2249,7 +2196,29 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Vision AI"
+      ]
+    },
+    {
+      "id": "사람인-1vukzsb",
+      "source": "사람인",
+      "company": "(주)아이벡스",
+      "title": "[AI Vision] 산업용 머신비전 솔루션 기술영업 매니저",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55875204&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "초대졸↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Vision AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2260,7 +2229,7 @@
       "source": "사람인",
       "company": "코드비전(주)",
       "title": "석박사 AI Research Engineer (Vision & NLP)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870859&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55880166&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -2273,7 +2242,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -2285,7 +2254,7 @@
       "source": "사람인",
       "company": "(주)미소정보기술",
       "title": "[미소정보기술] 웹 개발, AI Vision 모델 및 서비스 개발자 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649631&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55649631&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2296,7 +2265,7 @@
         "Vision AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2307,7 +2276,7 @@
       "source": "사람인",
       "company": "(주)티씨씨아이엔에스",
       "title": "[TCC INS] AI Vision 스마트팩토리 Project Leader 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808886&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808886&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2319,34 +2288,10 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
-      ]
-    },
-    {
-      "id": "사람인-1t55yh9",
-      "source": "사람인",
-      "company": "(주)더컴퍼니",
-      "title": "[경력자] Senior Software Engineer/Tech Lead-제조 AI·Vision",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734079&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "학력무관",
-      "location": "경남",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Vision AI",
-        "Industrial AI"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "Vision AI",
-        "Manufacturing AI"
       ]
     },
     {
@@ -2354,7 +2299,7 @@
       "source": "사람인",
       "company": "(주)더컴퍼니",
       "title": "[경력] AI Vision 개발자 - Python/PyTorch/OpenCV/YOLO",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734041&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734041&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -2368,10 +2313,34 @@
         "Python",
         "PyTorch"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
+      ]
+    },
+    {
+      "id": "사람인-1t55yh9",
+      "source": "사람인",
+      "company": "(주)더컴퍼니",
+      "title": "[경력자] Senior Software Engineer/Tech Lead-제조 AI·Vision",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55734079&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "학력무관",
+      "location": "경남",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "Vision AI",
+        "Industrial AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "Vision AI",
+        "Manufacturing AI"
       ]
     },
     {
@@ -2379,7 +2348,7 @@
       "source": "사람인",
       "company": "(주)펨트론",
       "title": "[펨트론] AI 비전·딥러닝 알고리즘 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55441362&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55441362&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -2390,7 +2359,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -2401,7 +2370,7 @@
       "source": "사람인",
       "company": "(주)스피어에이엑스",
       "title": "AI / 컴퓨터 비전 연구개발(R&D) 개발자 채용 (신입/경력)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648403&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55648403&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -2414,7 +2383,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2425,7 +2394,7 @@
       "source": "사람인",
       "company": "(주)스마트비전텍",
       "title": "AI 비전 장비 프로그래머 신입사원 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55807710&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55807710&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "초대졸↑",
@@ -2438,7 +2407,7 @@
       "skills": [
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -2449,7 +2418,7 @@
       "source": "사람인",
       "company": "(주)젠티크엑스",
       "title": "[펫테크 AI 스타트업] AI 비전인식 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781709&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55781709&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "초대졸↑",
@@ -2460,32 +2429,10 @@
         "AI·데이터"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "사람인-2b6pcg",
-      "source": "사람인",
-      "company": "(주)피아이이",
-      "title": "AI 비전 검사장비, 머신비전 솔루션 엔지니어 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55870761&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "초대졸↑",
-      "location": "경기",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Vision AI"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "Vision AI"
       ]
     },
     {
@@ -2493,7 +2440,7 @@
       "source": "사람인",
       "company": "(주)델타엑스",
       "title": "[AI GROUP] 비전 AI 연구소장, 개발자 및 서버관리자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728675&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55728675&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2508,7 +2455,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2519,7 +2466,7 @@
       "source": "사람인",
       "company": "다겸(주)",
       "title": "[병역특례]비전 AI 개발자 전문연구요원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55639058&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55639058&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -2531,7 +2478,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2542,7 +2489,7 @@
       "source": "사람인",
       "company": "(주)코어로보틱스",
       "title": "AI 기반 컴퓨터비전 SW 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55458385&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55458385&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -2554,7 +2501,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2565,7 +2512,7 @@
       "source": "사람인",
       "company": "(주)트윔",
       "title": "AI로봇비전 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55713737&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55713737&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2577,7 +2524,7 @@
         "Vision AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -2590,7 +2537,7 @@
       "source": "사람인",
       "company": "(주)스마트비전텍",
       "title": "C++프로그램 가능한 AI비전 S/W 경력 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55501958&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55501958&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "초대졸↑",
@@ -2603,7 +2550,7 @@
       "skills": [
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -2614,7 +2561,7 @@
       "source": "사람인",
       "company": "(주)유니스캔",
       "title": "머신비전·AI 영상처리 및 검사장비 HW/SW 개발 경력직 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55375107&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55375107&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -2626,7 +2573,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -2637,7 +2584,7 @@
       "source": "사람인",
       "company": "(주)하이퍼놀로지",
       "title": "[하이퍼놀로지] AI 비전 R&D 신입/경력 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55542435&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55542435&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "신입",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -2650,7 +2597,7 @@
       "skills": [
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -2661,7 +2608,7 @@
       "source": "사람인",
       "company": "펫웰비(주)",
       "title": "[펫웰비] AI 엔지니어 (컴퓨터비전·개체식별) 정규직 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55678777&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=d586a1cd-1c7f-4738-a08c-10f06e8f3df2",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55678777&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -2670,15 +2617,35 @@
       "deadline": "마감 확인",
       "fields": [
         "Vision AI",
-        "MLOps",
-        "AI/AX",
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
-        "Vision AI",
+        "Vision AI"
+      ]
+    },
+    {
+      "id": "사람인-13bdz1a",
+      "source": "사람인",
+      "company": "(주)아이테라",
+      "title": "AI 비젼 S/W 개발 및 운영 인원 채용",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55808865&location=ts&searchword=Vision+AI&searchType=search&paid_fl=n&search_uuid=a6b32da5-69d4-4cdb-bcca-8b6d963f019d",
+      "career": "신입·경력",
+      "careerGroup": "junior",
+      "education": "학력무관",
+      "location": "경기",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "MLOps",
+        "AI/AX"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
         "MLOps",
         "AI/AX"
       ]
@@ -2688,7 +2655,7 @@
       "source": "사람인",
       "company": "(주)씨어스",
       "title": "LLM Developer",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666337&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55666337&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -2703,7 +2670,7 @@
         "GCP",
         "Azure"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -2714,7 +2681,7 @@
       "source": "사람인",
       "company": "(주)케이에스엠",
       "title": "AX ( LLM ·Agent 엔지니어)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55856107&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55856107&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2728,7 +2695,7 @@
         "AI/AX"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -2742,7 +2709,7 @@
       "source": "사람인",
       "company": "현대오토에버(주)",
       "title": "[Tech] AI Engineer - LLM 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804219&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804219&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -2755,7 +2722,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "LLM"
@@ -2766,7 +2733,7 @@
       "source": "사람인",
       "company": "토스뱅크(주)",
       "title": "Product Manager ( LLM )",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55669492&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55669492&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -2779,7 +2746,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -2791,7 +2758,7 @@
       "source": "사람인",
       "company": "(주)솔트룩스",
       "title": "[솔트룩스]AI/ LLM 엔지니어 경력직 채용(5년 이상)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55451947&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55451947&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -2803,7 +2770,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중견기업",
       "focusKeywords": [
         "LLM"
@@ -2814,7 +2781,7 @@
       "source": "사람인",
       "company": "(주)비트컴퓨터",
       "title": "AI 개발자 모집 (헬스케어 / 의료 음성인식· LLM )",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55458034&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55458034&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -2828,7 +2795,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -2837,11 +2804,63 @@
       ]
     },
     {
+      "id": "사람인-dc09hu",
+      "source": "사람인",
+      "company": "한화시스템(주)",
+      "title": "[한화시스템/ICT] AI 인재Pool 등록( LLM 엔지니어(사전학습))",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804450&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "학력무관",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "LLM/NLP",
+        "Data Engineering",
+        "Industrial AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "LLM",
+        "Manufacturing AI",
+        "Data Engineering"
+      ]
+    },
+    {
+      "id": "사람인-101qejv",
+      "source": "사람인",
+      "company": "한화시스템(주)",
+      "title": "[한화시스템/ICT] AI 인재Pool 등록( LLM 엔지니어(파인튜닝))",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804555&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "학력무관",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "LLM/NLP",
+        "Data Engineering",
+        "Industrial AI"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "LLM",
+        "Manufacturing AI",
+        "Data Engineering"
+      ]
+    },
+    {
       "id": "사람인-14mmt9d",
       "source": "사람인",
       "company": "(주)미르이즈",
       "title": "기업부설연구소 AI Agent· LLM 연구개발 경력직(전남광주)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798519&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798519&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "인턴",
       "careerGroup": "intern",
       "education": "대졸↑",
@@ -2856,18 +2875,18 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
       ]
     },
     {
-      "id": "사람인-dc09hu",
+      "id": "사람인-1k7t4wa",
       "source": "사람인",
       "company": "한화시스템(주)",
-      "title": "[한화시스템/ICT] AI 인재Pool 등록( LLM 엔지니어(사전학습))",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804450&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "title": "[한화시스템/ICT] AI 인재Pool 등록( LLM 엔지니어(모델학습))",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804682&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -2880,7 +2899,7 @@
         "Industrial AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -2893,7 +2912,7 @@
       "source": "사람인",
       "company": "한화시스템(주)",
       "title": "[한화시스템/ICT] AI 인재Pool 등록( LLM 엔지니어(강화학습))",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804621&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804621&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -2906,59 +2925,7 @@
         "Industrial AI"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "LLM",
-        "Manufacturing AI",
-        "Data Engineering"
-      ]
-    },
-    {
-      "id": "사람인-101qejv",
-      "source": "사람인",
-      "company": "한화시스템(주)",
-      "title": "[한화시스템/ICT] AI 인재Pool 등록( LLM 엔지니어(파인튜닝))",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804555&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "학력무관",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "LLM/NLP",
-        "Data Engineering",
-        "Industrial AI"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "LLM",
-        "Manufacturing AI",
-        "Data Engineering"
-      ]
-    },
-    {
-      "id": "사람인-1k7t4wa",
-      "source": "사람인",
-      "company": "한화시스템(주)",
-      "title": "[한화시스템/ICT] AI 인재Pool 등록( LLM 엔지니어(모델학습))",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55804682&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "학력무관",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "LLM/NLP",
-        "Data Engineering",
-        "Industrial AI"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -2971,7 +2938,7 @@
       "source": "사람인",
       "company": "메리티움(주)",
       "title": "[메리티움] AI, QA 시스템 개발 Engineer (Python/ LLM )",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55597613&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55597613&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -2984,7 +2951,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -2995,7 +2962,7 @@
       "source": "사람인",
       "company": "(주)다비치안경체인",
       "title": "[다비치안경체인] AX 엔지니어 · LLM 엔지니어 경력직 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754735&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55754735&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3010,7 +2977,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3024,7 +2991,7 @@
       "source": "사람인",
       "company": "(주)블루개러지",
       "title": "AI Artist / LLM Engineer(3~5년)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55708481&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55708481&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3040,7 +3007,7 @@
         "SQL",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3053,7 +3020,7 @@
       "source": "사람인",
       "company": "(주)블루개러지",
       "title": "AI Artist / LLM Engineer(9년~)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55708461&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55708461&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3069,7 +3036,7 @@
         "SQL",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3082,7 +3049,7 @@
       "source": "사람인",
       "company": "(주)블루개러지",
       "title": "AI Artist / LLM Engineer(6~8년)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55708449&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55708449&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3098,7 +3065,7 @@
         "SQL",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3111,7 +3078,7 @@
       "source": "사람인",
       "company": "(주)시선에이아이",
       "title": "LLM AI 연구원 (전문연구요원)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55865714&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55865714&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -3123,7 +3090,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -3134,7 +3101,7 @@
       "source": "사람인",
       "company": "(주)에이아이매틱스",
       "title": "[에이아이매틱스] LLM 챗봇 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55470727&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55470727&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3145,7 +3112,7 @@
         "LLM/NLP"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -3156,7 +3123,7 @@
       "source": "사람인",
       "company": "팀스파르타(주)",
       "title": "[KANT] 오프라인 AI 튜터 모집 (AX / LLM / Physical AI)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798056&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798056&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3170,7 +3137,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -3183,7 +3150,7 @@
       "source": "사람인",
       "company": "(주)모라이",
       "title": "LLM 응용 소프트웨어 엔지니어 (자율주행 및 국방 시뮬레이션)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786045&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55786045&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3198,7 +3165,7 @@
         "Kubernetes",
         "Docker"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3210,7 +3177,7 @@
       "source": "사람인",
       "company": "(주)스카우트",
       "title": "AI Agent / LLM 기반 개발 (분석/설계/개발)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55816266&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55816266&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3222,7 +3189,7 @@
         "Data Science"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3234,7 +3201,7 @@
       "source": "사람인",
       "company": "(주)에너자이",
       "title": "LLM Researcher",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55792827&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55792827&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3248,7 +3215,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -3260,7 +3227,7 @@
       "source": "사람인",
       "company": "솔트웨어(주)",
       "title": "[경력] 데이터엔지니어 PM/PL, AI/ LLM 엔지니어 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55843438&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55843438&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3273,7 +3240,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3285,7 +3252,7 @@
       "source": "사람인",
       "company": "(주)디엑스이",
       "title": "[CJ 그룹 - DXE] AI/AX 플랫폼 개발 AI/ LLM 엔지니어 경력채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657099&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55657099&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3300,7 +3267,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3310,33 +3277,11 @@
       ]
     },
     {
-      "id": "사람인-14hg3l7",
-      "source": "사람인",
-      "company": "(주)유비소시어스",
-      "title": "헬스케어 스타트업 AI 모델러(Senior AI/ LLM Engineer)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55739513&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "대졸↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "LLM/NLP"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "LLM"
-      ]
-    },
-    {
       "id": "사람인-d41xvh",
       "source": "사람인",
       "company": "에이아이티스토리(주)",
       "title": "에이아이티스토리 AI 개발자 ( LLM , M/L) 채용 (신입)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767680&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767680&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "신입",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -3351,7 +3296,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3363,7 +3308,7 @@
       "source": "사람인",
       "company": "에이아이티스토리(주)",
       "title": "에이아이티스토리 AI 개발자 ( LLM , M/L) 채용 (경력)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767658&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55767658&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3378,7 +3323,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3390,7 +3335,7 @@
       "source": "사람인",
       "company": "(주)아이타이쿤",
       "title": "[신한은행] 글로벌 비대면 표준아키텍처 구축(AI· LLM /BXM/FE)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55856759&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55856759&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3401,7 +3346,7 @@
         "LLM/NLP"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -3412,7 +3357,7 @@
       "source": "사람인",
       "company": "모드니사회적협동조합",
       "title": "마곡) LG계열 AI Agent개발/Python / LLM 연계 경험 /1월-5월",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55855498&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55855498&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -3425,7 +3370,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "분류 필요",
       "focusKeywords": [
         "LLM"
@@ -3436,7 +3381,7 @@
       "source": "사람인",
       "company": "(주)인티그리트",
       "title": "[AI 플랫폼 SW] 로봇 주행 / AI SW ( LLM ) / 임베디드 SW 개발",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55576624&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55576624&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3450,7 +3395,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Physical AI",
@@ -3464,7 +3409,7 @@
       "source": "사람인",
       "company": "(주)소르테크",
       "title": "AI 솔루션( LLM /스마트팩토리) UI/UX 디자이너(경력)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55796345&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55796345&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3476,29 +3421,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "LLM"
-      ]
-    },
-    {
-      "id": "사람인-4n2yu4",
-      "source": "사람인",
-      "company": "(주)세이코어",
-      "title": "[세이코어] LLM AI 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55423598&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "대졸↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "LLM/NLP"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -3509,7 +3432,7 @@
       "source": "사람인",
       "company": "(주)비바이노베이션",
       "title": "[착한의사 비바이노베이션] LLM 모델 학습 전문가(시니어급)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55508434&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55508434&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -3521,18 +3444,40 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
       ]
     },
     {
-      "id": "사람인-13cmkts",
+      "id": "사람인-4n2yu4",
+      "source": "사람인",
+      "company": "(주)세이코어",
+      "title": "[세이코어] LLM AI 개발자 채용",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55423598&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "대졸↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "LLM/NLP"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "사람인-kvxnjp",
       "source": "사람인",
       "company": "(주)업스테이지",
-      "title": "LLM Inference Optimization",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55631368&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "title": "[독파모] LLM Evaluation & Analysis",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55631652&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "고졸↑",
@@ -3543,7 +3488,29 @@
         "LLM/NLP"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "스타트업",
+      "focusKeywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "사람인-13cmkts",
+      "source": "사람인",
+      "company": "(주)업스테이지",
+      "title": "LLM Inference Optimization",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55631368&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "고졸↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "LLM/NLP"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "스타트업",
       "focusKeywords": [
         "LLM"
@@ -3554,7 +3521,7 @@
       "source": "사람인",
       "company": "(주)업스테이지",
       "title": "AI Engineer - LLM Serving Platform",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55631563&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55631563&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "고졸↑",
@@ -3566,7 +3533,7 @@
         "MLOps"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "스타트업",
       "focusKeywords": [
         "LLM",
@@ -3574,33 +3541,11 @@
       ]
     },
     {
-      "id": "사람인-kvxnjp",
-      "source": "사람인",
-      "company": "(주)업스테이지",
-      "title": "[독파모] LLM Evaluation & Analysis",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55631652&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
-      "career": "확인 필요",
-      "careerGroup": "experienced",
-      "education": "고졸↑",
-      "location": "서울",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "LLM/NLP"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "스타트업",
-      "focusKeywords": [
-        "LLM"
-      ]
-    },
-    {
       "id": "사람인-2xz9mj",
       "source": "사람인",
       "company": "(주)브랜빕",
       "title": "AI Engineer (Enterprise AI / LLM Application Engineer)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668980&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55668980&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3613,7 +3558,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -3624,7 +3569,7 @@
       "source": "사람인",
       "company": "(주)이자",
       "title": "[(주)이자] LLM 트레이닝 설계 투자전문가",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55709581&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55709581&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3636,7 +3581,7 @@
         "Data Science"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
@@ -3648,7 +3593,7 @@
       "source": "사람인",
       "company": "아캐인(주)",
       "title": "[ARKAiN] LLM 개발자(3년이상)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798969&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55798969&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3659,7 +3604,7 @@
         "LLM/NLP"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM"
@@ -3670,7 +3615,7 @@
       "source": "사람인",
       "company": "위버로프트(주)",
       "title": "[이천 하이닉스근무] Java·Python LLM 서비스 개발자(중,고급)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55820187&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=9863431d-adc1-405f-a34c-06cbf85d262f",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55820187&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -3678,19 +3623,46 @@
       "employmentType": "정규직",
       "deadline": "마감 확인",
       "fields": [
-        "LLM/NLP",
-        "MLOps",
-        "AI/AX"
+        "LLM/NLP"
       ],
       "skills": [
         "Python",
         "Java"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "LLM"
+      ]
+    },
+    {
+      "id": "사람인-d8hz16",
+      "source": "사람인",
+      "company": "로로에프엔비(주)",
+      "title": "AI·데이터 엔지니어( LLM /RAG·규제 DB 구축)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55859828&location=ts&searchword=LLM&searchType=search&paid_fl=n&search_uuid=fb683a14-3e26-4d65-b356-4ed9ab4aa761",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "학력무관",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "LLM/NLP",
+        "MLOps",
+        "Data Engineering",
+        "AI/AX"
+      ],
+      "skills": [
+        "Python",
+        "RAG"
+      ],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "LLM",
         "MLOps",
+        "Data Engineering",
         "AI/AX"
       ]
     },
@@ -3699,7 +3671,7 @@
       "source": "사람인",
       "company": "(주)펨트론",
       "title": "[펨트론] AI 비전· 딥러닝 알고리즘 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55441362&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55441362&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -3713,35 +3685,10 @@
         "Python",
         "PyTorch"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
-      ]
-    },
-    {
-      "id": "사람인-68vstk",
-      "source": "사람인",
-      "company": "마리동물의학연구소",
-      "title": "LLM 개발자, CCTV, depth camera, 열화상카메라 영상인식 딥러닝",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55834402&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
-      "career": "신입",
-      "careerGroup": "junior",
-      "education": "학력무관",
-      "location": "충북",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "Vision AI",
-        "LLM/NLP",
-        "머신러닝"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "분류 필요",
-      "focusKeywords": [
-        "Vision AI",
-        "LLM"
       ]
     },
     {
@@ -3749,7 +3696,7 @@
       "source": "사람인",
       "company": "딥퓨전에이아이(주)",
       "title": "4D 이미징 레이다/카메라 딥러닝 개발자 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55646772&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55646772&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "대졸↑",
@@ -3763,33 +3710,35 @@
         "Python",
         "PyTorch"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
       ]
     },
     {
-      "id": "사람인-1q7w12k",
+      "id": "사람인-68vstk",
       "source": "사람인",
-      "company": "(주)우리엔시스템",
-      "title": "딥러닝 머신비전 필드 엔지니어 / CS팀 (신입/경력)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55322480&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "company": "마리동물의학연구소",
+      "title": "LLM 개발자, CCTV, depth camera, 열화상카메라 영상인식 딥러닝",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55834402&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "신입",
       "careerGroup": "junior",
-      "education": "고졸↑",
-      "location": "경기",
+      "education": "학력무관",
+      "location": "충북",
       "employmentType": "정규직",
       "deadline": "마감 확인",
       "fields": [
         "Vision AI",
+        "LLM/NLP",
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "분류 필요",
       "focusKeywords": [
-        "Vision AI"
+        "Vision AI",
+        "LLM"
       ]
     },
     {
@@ -3797,7 +3746,7 @@
       "source": "사람인",
       "company": "(주)신화엔지니어링",
       "title": "AI, 딥러닝 솔루션, 서버 개발 연구원 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55857891&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55857891&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3812,7 +3761,7 @@
       "skills": [
         "Python"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Science"
@@ -3823,7 +3772,7 @@
       "source": "사람인",
       "company": "주식회사이네이블러",
       "title": "[TIPS 선정] AI 비전 개발자( 딥러닝 검사) 경력 3년·스톡옵션",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55713579&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55713579&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3838,32 +3787,10 @@
         "Python",
         "PyTorch"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
-      ]
-    },
-    {
-      "id": "사람인-1twhz18",
-      "source": "사람인",
-      "company": "세종기술(주)",
-      "title": "세종기술 S/W 인력(머신비젼, 딥러닝 , SI) 신입 및 경력 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55703925&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
-      "career": "신입",
-      "careerGroup": "junior",
-      "education": "초대졸↑",
-      "location": "세종",
-      "employmentType": "정규직",
-      "deadline": "마감 확인",
-      "fields": [
-        "머신러닝"
-      ],
-      "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "중소기업",
-      "focusKeywords": [
-        "AI"
       ]
     },
     {
@@ -3871,7 +3798,7 @@
       "source": "사람인",
       "company": "(주)케이에이치정보교육원",
       "title": "[KDT AI Campus] Vision AI· 딥러닝 실무 강사 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782598&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55782598&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3884,7 +3811,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -3896,7 +3823,7 @@
       "source": "사람인",
       "company": "(주)아이벡스",
       "title": "[전문연구요원 가능] 딥러닝 리서치 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55772752&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55772752&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -3909,7 +3836,7 @@
         "AI Research"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Science"
@@ -3920,7 +3847,7 @@
       "source": "사람인",
       "company": "(주)아이티앱스",
       "title": "AI 영상 분석 및 딥러닝 개발자 경력 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55709692&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55709692&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "학력무관",
@@ -3934,7 +3861,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI",
@@ -3947,7 +3874,7 @@
       "source": "사람인",
       "company": "모드니사회적협동조합",
       "title": "청주 오창/LG엔솔 AI 영상/ 딥러닝 /Python C++/초-중급/1월-6월",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55817895&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55817895&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "초대졸↑",
@@ -3962,7 +3889,7 @@
         "Python",
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "분류 필요",
       "focusKeywords": [
         "Vision AI"
@@ -3973,7 +3900,7 @@
       "source": "사람인",
       "company": "렉서스에이아이솔루션(주)",
       "title": "렉서스에이아이솔루션(주)에서 JAVA 백엔드·임베디드 딥러닝 개발자 모십니다",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55395681&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55395681&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "학력무관",
@@ -3986,7 +3913,7 @@
       "skills": [
         "Java"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -3997,7 +3924,7 @@
       "source": "사람인",
       "company": "티엔에스에이아이 주식회사",
       "title": "AI 딥러닝 개발자 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718900&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55718900&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "신입·경력",
       "careerGroup": "junior",
       "education": "석사↑",
@@ -4012,7 +3939,7 @@
         "PyTorch",
         "C++"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -4023,7 +3950,7 @@
       "source": "사람인",
       "company": "에이치알브로스",
       "title": "코스닥상장사 딥러닝 검사SW 모집 - 근무지 경기수원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55752430&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55874897&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -4035,10 +3962,32 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "분류 필요",
       "focusKeywords": [
         "Vision AI"
+      ]
+    },
+    {
+      "id": "사람인-1twhz18",
+      "source": "사람인",
+      "company": "세종기술(주)",
+      "title": "세종기술 S/W 인력(머신비젼, 딥러닝 , SI) 신입 및 경력 모집",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55703925&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
+      "career": "신입",
+      "careerGroup": "junior",
+      "education": "초대졸↑",
+      "location": "세종",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "머신러닝"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "AI"
       ]
     },
     {
@@ -4046,7 +3995,7 @@
       "source": "사람인",
       "company": "글로빛(주)",
       "title": "[글로빛논문컨설팅] 빅데이터 분석,AI(머신러닝, 딥러닝 )박사",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769101&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55769101&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "경력무관",
       "careerGroup": "junior",
       "education": "확인 필요",
@@ -4058,10 +4007,56 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Data Science"
+      ]
+    },
+    {
+      "id": "사람인-phfi6n",
+      "source": "사람인",
+      "company": "(주)뷰런테크놀로지",
+      "title": "Deep Learning Engineer(E2E 자율주행)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55879126&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "대졸↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "머신러닝"
+      ],
+      "skills": [],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "AI"
+      ]
+    },
+    {
+      "id": "사람인-1fmobef",
+      "source": "사람인",
+      "company": "(주)뷰런테크놀로지",
+      "title": "Deep Learning Engineer(Perception)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55878879&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
+      "career": "확인 필요",
+      "careerGroup": "experienced",
+      "education": "석사↑",
+      "location": "서울",
+      "employmentType": "정규직",
+      "deadline": "마감 확인",
+      "fields": [
+        "머신러닝"
+      ],
+      "skills": [
+        "Python"
+      ],
+      "collectedAt": "2026-12-19T00:01:47.433Z",
+      "companyType": "중소기업",
+      "focusKeywords": [
+        "AI"
       ]
     },
     {
@@ -4069,7 +4064,7 @@
       "source": "사람인",
       "company": "(주)뷰런테크놀로지",
       "title": "Deep Learning Engineer(Perception)(전문연구요원 가능)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55413493&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55413493&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -4084,7 +4079,7 @@
         "Python",
         "PyTorch"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "Vision AI"
@@ -4095,7 +4090,7 @@
       "source": "사람인",
       "company": "커리어셀파",
       "title": "반도체 장비사 / Deep learning(PHM, Data analysis) 엔지니어",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55866263&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55866263&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "석사↑",
@@ -4110,7 +4105,7 @@
         "Python",
         "TensorFlow"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "분류 필요",
       "focusKeywords": [
         "Manufacturing AI"
@@ -4121,7 +4116,7 @@
       "source": "사람인",
       "company": "(주)드림에이치알",
       "title": "영업 Account Manager-NVIDIA 공식 파트너, AI/Deep Learning 전",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797760&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=1794d0f5-c6da-4899-b7a2-5739613c09fe",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=search&rec_idx=55797760&location=ts&searchword=%EB%94%A5%EB%9F%AC%EB%8B%9D&searchType=search&paid_fl=n&search_uuid=77c66705-d044-488f-8d00-4f46dc1d4ea5",
       "career": "확인 필요",
       "careerGroup": "experienced",
       "education": "대졸↑",
@@ -4132,7 +4127,7 @@
         "머신러닝"
       ],
       "skills": [],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "중소기업",
       "focusKeywords": [
         "AI"
@@ -4167,7 +4162,7 @@
         "Java",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4206,7 +4201,7 @@
         "Java",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4244,7 +4239,7 @@
         "Java",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4284,7 +4279,7 @@
         "Java",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4293,72 +4288,6 @@
         "Data Engineering",
         "Data Science",
         "AI/AX"
-      ]
-    },
-    {
-      "id": "Moloco Careers-8003052003",
-      "source": "Moloco Careers",
-      "company": "Moloco",
-      "title": "QA Engineer (1-Year Contract)",
-      "url": "https://job-boards.greenhouse.io/moloco/jobs/8003052003",
-      "career": "공고별 확인",
-      "careerGroup": "intern",
-      "education": "공고별 확인",
-      "location": "Seoul, Korea",
-      "employmentType": "공고별 확인",
-      "deadline": "채용시마감",
-      "fields": [
-        "Vision AI",
-        "LLM/NLP",
-        "Data Science",
-        "Data Engineering",
-        "머신러닝"
-      ],
-      "skills": [
-        "RAG",
-        "Go"
-      ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "대기업",
-      "focusKeywords": [
-        "Vision AI",
-        "LLM",
-        "Data Engineering",
-        "Data Science"
-      ]
-    },
-    {
-      "id": "Moloco Careers-8215108003",
-      "source": "Moloco Careers",
-      "company": "Moloco",
-      "title": "QA Engineer Intern (3-month Internship)",
-      "url": "https://job-boards.greenhouse.io/moloco/jobs/8215108003",
-      "career": "Internship",
-      "careerGroup": "intern",
-      "education": "공고별 확인",
-      "location": "Seoul, Korea",
-      "employmentType": "공고별 확인",
-      "deadline": "채용시마감",
-      "fields": [
-        "Vision AI",
-        "LLM/NLP",
-        "Data Science",
-        "Data Engineering",
-        "머신러닝"
-      ],
-      "skills": [
-        "Python",
-        "RAG",
-        "Java",
-        "Go"
-      ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
-      "companyType": "대기업",
-      "focusKeywords": [
-        "Vision AI",
-        "LLM",
-        "Data Engineering",
-        "Data Science"
       ]
     },
     {
@@ -4390,7 +4319,7 @@
         "RAG",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4424,7 +4353,7 @@
         "RAG",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4464,7 +4393,7 @@
         "C++",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4496,7 +4425,7 @@
         "RAG",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4533,7 +4462,7 @@
         "C++",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4568,7 +4497,7 @@
         "GCP",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4600,7 +4529,7 @@
         "RAG",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "Vision AI",
@@ -4634,7 +4563,7 @@
         "RAG",
         "Go"
       ],
-      "collectedAt": "2026-12-18T00:05:42.925Z",
+      "collectedAt": "2026-12-19T00:01:47.433Z",
       "companyType": "대기업",
       "focusKeywords": [
         "LLM",
